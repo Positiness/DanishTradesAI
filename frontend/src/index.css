@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-trade-red: #E63946;
+  --color-trade-blue: #1D3557;
+  --color-trade-light: #F1FAEE;
+  --color-trade-accent: #457B9D;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-trade-light);
+    color: var(--color-trade-blue);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}

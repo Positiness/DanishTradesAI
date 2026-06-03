@@ -1,0 +1,22 @@
+{
+    "name": "DanishTrades AI",
+    "short_name": "DanishTrades",
+    "description": "Tal om dit job - så laver vi fakturaen automatisk",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#F1FAEE",
+    "theme_color": "#E63946",
+    "orientation": "portrait",
+    "icons": [
+      {
+        "src": "/icons/icon-192x192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "/icons/icon-512x512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  }
